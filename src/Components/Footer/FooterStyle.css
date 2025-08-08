@@ -1,0 +1,76 @@
+.footer-maindiv {
+	height: 120px;
+	background-color: rgb(15, 21, 27);
+}
+
+#social-networks-container {
+	text-align: center;
+	padding-top: 2%;
+}
+
+.footer-social-networks-icons {
+	padding: 25px;
+	margin-right: 10px;
+	margin-left: 10px;
+	background-repeat: no-repeat;
+	background-size: 45px;
+	cursor: pointer;
+	opacity: 0.2;
+}
+
+.footer-social-networks-icons:hover {
+	transition-duration: 0.7s;
+	opacity: 1;
+	transform: scale(1.5);
+}
+
+#linkedin-logo {
+	background-image: url('SocialNetworkLogos/linkedin.png');
+}
+
+#github-logo {
+	background-image: url('SocialNetworkLogos/github.png');
+}
+
+#codepen-logo {
+	background-image: url('SocialNetworkLogos/codepen.png');
+}
+
+#Footer {
+	margin-top: 25px;
+	opacity: 0.35;
+	font-weight: bold;
+	color: rgba(255, 255, 255, 0.993);
+	font-size: 15px;
+	display: flex;
+	justify-content: center;
+	font-family: Nunito;
+	user-select: none;
+}
+
+@media(max-height: 700px) {
+	.footer-maindiv {
+		height: 450px;
+	}
+	#social-networks-container {
+		padding-top: 320px;
+	}
+}
+
+@media(max-height: 320px) {
+	.footer-maindiv {
+		height: 600px;
+	}
+	#social-networks-container {
+		padding-top: 450px;
+	}
+}
+
+@media(max-height: 180px) {
+	.footer-maindiv {
+		height: 1000px;
+	}
+	#social-networks-container {
+		padding-top: 450px;
+	}
+}

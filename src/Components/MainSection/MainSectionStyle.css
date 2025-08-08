@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo:wght@900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&display=swap');
+.main-section-main-cotainer {
+	min-height: 115vh;
+	width: 100%;
+	background-color: rgb(15, 21, 27);
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position-x: center;
+	background-position-y: end;
+	margin-bottom: -1px;
+     user-select: none;
+	
+}
+
+#backgroundContainer {
+	min-height: 110vh;
+	width: 100%;
+	background-image: url('../../IMG/mainSectionImageDarkend.jpg');
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position-x: center;
+	margin: auto;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	justify-content: space-between;
+	clip-path: polygon(0 0, 100% 0, 100% 84%, 100% 92%, 29% 100%, 0 92%);
+
+}
+
+.main-section-top-logo {
+	padding: 20px;
+	color: white;
+	position: absolute;
+	top: 4vh;
+	display: none;
+}
+
+.main-section-content {
+	min-height: 60vh;
+	width: 90%;
+	text-align: center;
+	line-height: 65px;
+}
+
+#main-section-headers-btns-container {
+	margin-top: 17vh;
+}
+
+.main-header-part1 {
+	font-family: 'Exo', sans-serif;
+	font-size: 3rem;
+	color: white;
+}
+
+.main-header-part2 {
+	font-family: 'Exo', sans-serif;
+	font-size: 5.5rem;
+	color: white;
+}
+
+.main-header-part3 {
+	font-family: 'Exo', sans-serif;
+	font-size: 1.5rem;
+	color: white;
+}
+
+.main-section-content-btn-container {
+	width: 50%;
+	margin: auto;
+
+}
+
+.main-section-btns {
+	font-size: 1.2em;
+	padding: 15px;
+	width: 240px;
+	margin: 10px;
+	background: none;
+	border: solid white 1px;
+	color: white;
+	font-family: 'Audiowide', cursive;
+	left: 0;
+	font-weight: bolder;
+	cursor: pointer;
+	outline: none;
+	box-shadow: inset 0 0 1em rgba(251, 81, 81, 0.4), 0 0 1em rgba(251, 81, 81, 0.4);
+	border: #fb5454 solid 3px;
+}
+
+#btn-1:hover {
+	background-color: #fb5454;
+	;
+	box-shadow: inset 0 0 0 rgba(251, 81, 81, 0.4), 0 0 1.5em rgba(251, 81, 81, 0.6);
+	color: white;
+	-webkit-transition: 0.5s;
+	-moz-transition: 0.5s;
+	-o-transition: 0.5s;
+	transition: 0.5s;
+	text-shadow: 0 0 2px #ffffff, 0 0 10px #ffffff, 0 0 5px #fb5454;
+}
+
+#btn-2 {
+	background-color: #fb5454;
+}
+
+#btn-2:hover {
+	background-color: transparent;
+	box-shadow: inset 0 0 0 rgba(251, 81, 81, 0.4), 0 0 1.5em rgba(251, 81, 81, 0.6);
+	transition-duration: 0.5s;
+	text-shadow: 0 0 2px #ffffff, 0 0 10px #ffffff, 0 0 5px #fb5454;
+	-webkit-transition: 0.5s;
+	-moz-transition: 0.5s;
+	-o-transition: 0.5s;
+	transition: 0.5s;
+}
+
+#main-section-arrow-container {
+	padding: 25px;
+	display: flex;
+	justify-content: center;
+	margin-bottom: 10vh;
+}
+
+#arrow-href1 {
+	padding: 32px;
+	padding-right: 48px;
+	background-image: url('../../IMG/arrowdown-1.gif');
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+
+.glowingText {
+	color: transparent;
+	text-shadow: 0 0 1px #ffffff, 0 0 10px #f0f0f0;
+	animation: blink 1.5s infinite alternate;
+}
+
+@media (max-width:700px) {
+	.main-header-part1 {
+		font-size: 1.7rem;
+	}
+	.main-header-part2 {
+		font-size: 3.5rem;
+		
+	}
+	.main-header-part3 {
+		font-size: 1.2rem;
+		
+	}
+	.main-section-content-btn-container {
+		text-align: center;
+	}
+	.main-section-btns {
+		font-size: 12px;
+		width: 95%;
+	}
+}

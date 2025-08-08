@@ -1,0 +1,62 @@
+#sideBar-maindiv {
+	color: white;
+	height: 30%;
+	min-width: 5%;
+	position: fixed;
+	top: 0;
+	z-index: 1;
+	background-color: transparent;
+}
+
+#container {
+	position: fixed;
+     top: 36%;
+     left: 4px;
+	display: flex;
+	flex-direction: column;
+}
+
+.sidebar-social-networks-icons {
+	padding: 17px;
+	padding-bottom: 28px;
+	margin: 5px;
+	background-repeat: no-repeat;
+	background-size: contain;
+	background-position-x: center;
+	opacity: 0.05;
+}
+
+.sidebar-social-networks-icons:hover {
+	opacity: 0.7;
+	cursor: pointer;
+	transition-duration: 0.3s;
+}
+
+#linkedin-sd {
+	background-image: url('../../IMG/SocialNetworkLogos/linkedin.png');
+}
+
+#github-sd {
+	background-image: url('../../IMG/SocialNetworkLogos/github.png');
+}
+
+#codepen-sd {
+	background-image: url('../../IMG/SocialNetworkLogos/codepen.png');
+}
+
+@media(max-height: 500px) {
+	#container {
+		position: fixed;
+		top: 18%;
+	}
+	.sidebar-social-networks-icons {
+          padding: 16px;
+          margin: 8px;
+	}
+}
+
+@media(max-width: 800px) {
+	.sidebar-social-networks-icons {
+		display: none;
+	}
+}
